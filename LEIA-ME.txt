@@ -1,0 +1,21 @@
+DARK HOUSE — SITE INSTITUCIONAL
+
+Arquivos:
+- index.html: estrutura e conteúdo do site
+- style.css: visual, cores e responsividade
+- script.js: menu mobile, ano automático e formulário
+- imagens/: imagens fornecidas e imagem de conceito da fachada
+
+COMO ABRIR:
+1. Extraia o ZIP para uma pasta.
+2. Abra a pasta no Visual Studio Code.
+3. Abra o arquivo index.html no navegador (ou use a extensão Live Server).
+
+PERSONALIZAÇÃO IMPORTANTE:
+No arquivo script.js, procure:
+const EMAIL_EMPRESA = '';
+Coloque dentro das aspas o e-mail oficial que deverá receber os pedidos de orçamento.
+Sem configurar esse e-mail, o formulário mostra uma orientação e não envia mensagens.
+
+Antes de publicar, revise os textos dos serviços e acrescente telefone, endereço, redes sociais e área de atendimento reais da empresa.
+As imagens da fachada são uma proposta visual/conceitual, não uma fotografia de obra concluída.
